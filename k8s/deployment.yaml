@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: complaintbox
-          image: alanjose2929/complaintbox:latest
+          image: alanjose2929/complaintbox:1
           ports:
             - containerPort: 8000
 ---
