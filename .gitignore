@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+staticfiles/
+zap-out/
+zap.log
+semgrep.txt
